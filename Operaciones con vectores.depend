@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1769706662 source:c:\users\axel\desktop\4to semestre\estructura de datos\operaciones con vectores\main.cpp
+	<iostream>
+	"Vector.hpp"
+
+1770313153 c:\users\axel\desktop\4to semestre\estructura de datos\operaciones con vectores\vector.hpp
+	<iostream>
+	"Vector.hpp"
+	<iostream>
+
+1770248540 source:c:\users\axel\desktop\4to semestre\estructura de datos\operaciones con vectores\vector.cpp
+	"Vector.hpp"
+	<cmath>
+
